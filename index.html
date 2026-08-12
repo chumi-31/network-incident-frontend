@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Network Outage and Incident Tracking System</title>
+<meta name="description" content="Enterprise platform to monitor network outages, report incidents, and coordinate engineer response in real time." />
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body data-page="home">
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="M6 6l5 5M18 6l-5 5M6 18l5-5M18 18l-5-5"/></svg>
+      </span>
+      <span class="brand-text">NetPulse<small>Incident Tracking</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#vision">Vision</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Live network observability</span>
+      <h1>Detect outages.<br/><span class="grad">Resolve incidents faster.</span></h1>
+      <p class="lead">A single workspace for users to report network disruptions and for engineers to track, triage and resolve incidents across your infrastructure — built for reliability teams that care about uptime.</p>
+      <div class="hero-cta">
+        <a href="signup.html" class="btn btn-primary">
+          Get started
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="login.html" class="btn btn-ghost">Sign in</a>
+      </div>
+      <div class="hero-stats">
+        <div class="s"><b>99.98%</b><span>Detection uptime</span></div>
+        <div class="s"><b>&lt; 30s</b><span>Alert latency</span></div>
+        <div class="s"><b>4.2k+</b><span>Incidents resolved</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-head">
+        <span class="pulse"></span>
+        <h4>Network status — Region EU-West</h4>
+        <span>Live</span>
+      </div>
+      <svg class="network-svg" viewBox="0 0 500 280">
+        <line class="link" x1="250" y1="140" x2="80"  y2="60"/>
+        <line class="link" x1="250" y1="140" x2="420" y2="60"/>
+        <line class="link" x1="250" y1="140" x2="80"  y2="220"/>
+        <line class="link" x1="250" y1="140" x2="420" y2="220"/>
+        <line class="link" x1="250" y1="140" x2="250" y2="30"/>
+        <line class="link" x1="250" y1="140" x2="250" y2="250"/>
+        <circle class="node" cx="250" cy="140" r="22"/>
+        <circle class="node ok"   cx="80"  cy="60"  r="14"/>
+        <circle class="node alt"  cx="420" cy="60"  r="14"/>
+        <circle class="node warn" cx="80"  cy="220" r="14"/>
+        <circle class="node ok"   cx="420" cy="220" r="14"/>
+        <circle class="node alt"  cx="250" cy="30"  r="12"/>
+        <circle class="node ok"   cx="250" cy="250" r="12"/>
+      </svg>
+      <div class="metric-row">
+        <div class="metric"><div class="label">Healthy</div><div class="value green">42</div></div>
+        <div class="metric"><div class="label">Active</div><div class="value blue">7</div></div>
+        <div class="metric"><div class="label">Alerts</div><div class="value amber">3</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision" class="block">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Vision</h2>
+      <p>Make every network outage observable, accountable, and recoverable — in minutes, not hours.</p>
+    </div>
+    <div id="features" class="feature-grid">
+      <div class="feature">
+        <div class="ic">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 4 18 3-9h6"/></svg>
+        </div>
+        <h3>Real-time monitoring</h3>
+        <p>Continuous health checks across nodes, links, and regions surface outages the moment they happen.</p>
+      </div>
+      <div class="feature teal">
+        <div class="ic">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Structured incident intake</h3>
+        <p>Users report issues with severity and context; engineers get a clean queue with everything they need.</p>
+      </div>
+      <div class="feature green">
+        <div class="ic">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>Resolution that sticks</h3>
+        <p>Every incident has an owner, a timeline, and a status — closed only when the network is truly healthy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="block" style="background:#f1f7fd">
+  <div class="container about-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> About the platform</span>
+      <h2>Built for reliability teams that can't afford downtime.</h2>
+      <p>The Network Outage and Incident Tracking System unifies reporting, triage and resolution into one workspace. Users submit incidents in seconds; engineers see what's assigned, prioritize by severity, and close the loop with a single click.</p>
+      <ul class="about-list">
+        <li><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span> Role-based dashboards for users and engineers</li>
+        <li><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span> Severity tagging and live status tracking</li>
+        <li><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span> Historical record for every incident, forever</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="art-head">
+        <span class="pulse" style="background:#1e6cf0;box-shadow:0 0 0 6px rgba(30,108,240,.18)"></span>
+        <h4>Incident timeline</h4>
+        <span>Today</span>
+      </div>
+      <div style="display:grid;gap:12px;margin-top:6px">
+        <div class="metric" style="display:flex;justify-content:space-between;align-items:center">
+          <div><div class="label">Core Router · EU-W1</div><div style="font-size:14px;margin-top:4px">Latency spike detected</div></div>
+          <span class="badge sev-high">High</span>
+        </div>
+        <div class="metric" style="display:flex;justify-content:space-between;align-items:center">
+          <div><div class="label">DNS Resolver</div><div style="font-size:14px;margin-top:4px">Timeouts above threshold</div></div>
+          <span class="badge sev-medium">Medium</span>
+        </div>
+        <div class="metric" style="display:flex;justify-content:space-between;align-items:center">
+          <div><div class="label">Edge POP · LON</div><div style="font-size:14px;margin-top:4px">Restored after failover</div></div>
+          <span class="badge status-resolved">Resolved</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="block" style="padding-top:30px">
+  <div class="container">
+    <div style="background:var(--grad);border-radius:24px;padding:50px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;box-shadow:var(--shadow-lg)">
+      <div>
+        <h2 style="margin:0 0 8px;font-size:28px">Start tracking outages in minutes.</h2>
+        <p style="margin:0;opacity:.9;max-width:520px">Create an account, invite your engineers, and turn chaotic incident response into a calm, repeatable workflow.</p>
+      </div>
+      <a href="signup.html" class="btn" style="background:#fff;color:var(--blue);font-weight:700">Create your account →</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="M6 6l5 5M18 6l-5 5M6 18l5-5M18 18l-5-5"/></svg>
+          </span>
+          <span class="brand-text" style="color:#fff">NetPulse<small style="color:#8fa1b6">Incident Tracking</small></span>
+        </div>
+        <p style="margin-top:14px;font-size:14px;max-width:300px">Modern network outage and incident management for reliability teams.</p>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <a href="#features">Features</a>
+        <a href="#vision">Vision</a>
+        <a href="signup.html">Sign Up</a>
+      </div>
+      <div>
+        <h5>Resources</h5>
+        <a href="#about">About</a>
+        <a href="#">Documentation</a>
+        <a href="#">API Reference</a>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <a href="mailto:hello@netpulse.app">hello@netpulse.app</a>
+        <a href="#">+1 (555) 010-4242</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 NetPulse · Network Outage & Incident Tracking System</span>
+      <span>Crafted for reliability engineers</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
